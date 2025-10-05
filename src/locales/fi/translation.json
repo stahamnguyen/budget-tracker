@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "budget": "Budjetti",
+    "settings": "Asetukset"
+  },
+  "form": {
+    "labels": {
+      "amount": "Määrä",
+      "description": "Kuvaus",
+      "paymentSource": "Maksutapa",
+      "category": "Kategoria",
+      "createdAt": "Luotu"
+    },
+    "placeholders": {
+      "amount": "Syötä määrä",
+      "description": "Syötä kuvaus",
+      "selectPaymentSource": "Valitse maksutapa",
+      "selectCategory": "Valitse kategoria"
+    },
+    "paymentSources": {
+      "card": "Kortti",
+      "cash": "Käteinen"
+    }
+  },
+  "buttons": {
+    "addEntry": "Lisää merkintä",
+    "delete": "Poista",
+    "edit": "Muokkaa",
+    "save": "Tallenna",
+    "cancel": "Peruuta",
+    "apply": "Käytä",
+    "clear": "Tyhjennä"
+  },
+  "table": {
+    "headers": {
+      "description": "Kuvaus",
+      "amount": "Määrä",
+      "category": "Kategoria",
+      "paymentSource": "Maksutapa",
+      "createdAt": "Luotu",
+      "actions": "Toiminnot"
+    },
+    "noEntries": "Ei merkintöjä",
+    "noResults": "Ei tuloksia",
+    "totalAmount": "Kokonaismäärä"
+  },
+  "settings": {
+    "darkMode": "Tumma tila",
+    "currency": "Valuutta",
+    "language": "Kieli",
+    "title": "Asetukset"
+  },
+  "pagination": {
+    "previous": "Edellinen",
+    "next": "Seuraava",
+    "page": "Sivu",
+    "of": "/",
+    "rowsPerPage": "Rivejä sivulla"
+  },
+  "filters": {
+    "title": "Suodattimet",
+    "description": "Kuvaus",
+    "category": "Kategoria",
+    "dateRange": "Aikaväli",
+    "from": "Alkaen",
+    "to": "Päättyen",
+    "allCategories": "Kaikki kategoriat"
+  },
+  "validation": {
+    "descriptionRequired": "Syötä kuvaus",
+    "descriptionMaxLength": "Kuvaus ei voi ylittää {{max}} merkkiä",
+    "amountRequired": "Syötä kelvollinen määrä",
+    "amountPositive": "Määrän on oltava suurempi kuin 0",
+    "amountMax": "Määrä ei voi ylittää {{max}}",
+    "categoryRequired": "Valitse kategoria",
+    "paymentSourceRequired": "Valitse maksutapa"
+  },
+  "messages": {
+    "success": {
+      "entryCreated": "Budjettimerkintä luotu onnistuneesti",
+      "entryUpdated": "Budjettimerkintä päivitetty onnistuneesti",
+      "entryDeleted": "Budjettimerkintä poistettu onnistuneesti"
+    },
+    "error": {
+      "generic": "Tapahtui virhe. Yritä uudelleen."
+    }
+  },
+  "dialogs": {
+    "deleteConfirm": {
+      "title": "Poista merkintä",
+      "description": "Haluatko varmasti poistaa tämän merkinnän? Tätä toimintoa ei voi perua."
+    },
+    "addEntry": {
+      "title": "Lisää budjettimerkintä"
+    },
+    "editEntry": {
+      "title": "Muokkaa budjettimerkintää"
+    }
+  },
+  "categories": {
+    "foodBeverage": "Ruoka ja juoma",
+    "transportation": "Liikenne",
+    "housing": "Asuminen",
+    "utilities": "Apuohjelmat",
+    "healthcare": "Terveydenhuolto",
+    "entertainment": "Viihde",
+    "shopping": "Ostokset",
+    "education": "Koulutus",
+    "insurance": "Vakuutus",
+    "savings": "Säästöt",
+    "debtPayment": "Velan maksu",
+    "travel": "Matkailu",
+    "fitnessSports": "Kuntoilu ja urheilu",
+    "personalCare": "Henkilökohtainen hoito",
+    "giftsDonations": "Lahjat ja lahjoitukset",
+    "petCare": "Lemmikkien hoito",
+    "homeMaintenance": "Kodin ylläpito",
+    "subscriptions": "Tilaukset",
+    "businessExpenses": "Liiketoiminnan kulut",
+    "other": "Muu"
+  }
+}

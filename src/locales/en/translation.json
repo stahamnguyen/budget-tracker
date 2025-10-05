@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "budget": "Budget",
+    "settings": "Settings"
+  },
+  "form": {
+    "labels": {
+      "amount": "Amount",
+      "description": "Description",
+      "paymentSource": "Payment Source",
+      "category": "Category",
+      "createdAt": "Created At"
+    },
+    "placeholders": {
+      "amount": "Enter amount",
+      "description": "Enter description",
+      "selectPaymentSource": "Select payment source",
+      "selectCategory": "Select category"
+    },
+    "paymentSources": {
+      "card": "Card",
+      "cash": "Cash"
+    }
+  },
+  "buttons": {
+    "addEntry": "Add Entry",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "clear": "Clear"
+  },
+  "table": {
+    "headers": {
+      "description": "Description",
+      "amount": "Amount",
+      "category": "Category",
+      "paymentSource": "Payment Source",
+      "createdAt": "Created At",
+      "actions": "Actions"
+    },
+    "noEntries": "No entries yet",
+    "noResults": "No results found",
+    "totalAmount": "Total Amount"
+  },
+  "settings": {
+    "darkMode": "Dark Mode",
+    "currency": "Currency",
+    "language": "Language",
+    "title": "Settings"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+    "rowsPerPage": "Rows per page"
+  },
+  "filters": {
+    "title": "Filters",
+    "description": "Description",
+    "category": "Category",
+    "dateRange": "Date Range",
+    "from": "From",
+    "to": "To",
+    "allCategories": "All Categories"
+  },
+  "validation": {
+    "descriptionRequired": "Please enter a description",
+    "descriptionMaxLength": "Description cannot exceed {{max}} characters",
+    "amountRequired": "Please enter a valid amount",
+    "amountPositive": "Amount must be greater than 0",
+    "amountMax": "Amount cannot exceed {{max}}",
+    "categoryRequired": "Please select a category",
+    "paymentSourceRequired": "Please select a payment source"
+  },
+  "messages": {
+    "success": {
+      "entryCreated": "Budget entry created successfully",
+      "entryUpdated": "Budget entry updated successfully",
+      "entryDeleted": "Budget entry deleted successfully"
+    },
+    "error": {
+      "generic": "An error occurred. Please try again."
+    }
+  },
+  "dialogs": {
+    "deleteConfirm": {
+      "title": "Delete Entry",
+      "description": "Are you sure you want to delete this entry? This action cannot be undone."
+    },
+    "addEntry": {
+      "title": "Add Budget Entry"
+    },
+    "editEntry": {
+      "title": "Edit Budget Entry"
+    }
+  },
+  "categories": {
+    "foodBeverage": "Food & Beverage",
+    "transportation": "Transportation",
+    "housing": "Housing",
+    "utilities": "Utilities",
+    "healthcare": "Healthcare",
+    "entertainment": "Entertainment",
+    "shopping": "Shopping",
+    "education": "Education",
+    "insurance": "Insurance",
+    "savings": "Savings",
+    "debtPayment": "Debt Payment",
+    "travel": "Travel",
+    "fitnessSports": "Fitness & Sports",
+    "personalCare": "Personal Care",
+    "giftsDonations": "Gifts & Donations",
+    "petCare": "Pet Care",
+    "homeMaintenance": "Home Maintenance",
+    "subscriptions": "Subscriptions",
+    "businessExpenses": "Business Expenses",
+    "other": "Other"
+  }
+}
